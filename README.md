@@ -29,6 +29,14 @@ Take a look at my core repositories:
   <a href="https://github.com/Temurbek3912/AI-Comics">
     <img src="./assets/card-aicomics.svg" width="49%" alt="AI-Comics">
   </a>
+  <a href="https://github.com/Temurbek3912/Traffix-Vision-AI">
+    <img src="./assets/card-traffix.svg" width="49%" alt="Traffix-Vision-AI">
+  </a>
+</p>
+<p float="left" align="middle">
+  <a href="https://github.com/Temurbek3912/TenderMind">
+    <img src="./assets/card-tendermind.svg" width="49%" alt="TenderMind">
+  </a>
   <a href="https://github.com/Temurbek3912/AI-Cinema">
     <img src="./assets/card-aicinema.svg" width="49%" alt="AI-Cinema">
   </a>
@@ -65,6 +73,8 @@ pip install -e ".[pdf]"
 | Project | Category | Description | Link |
 | :--- | :--- | :--- | :--- |
 | `AI-Comics` | Creative Studio | Manga, comics, webtoons, books & Gemini Vision translation | [View Repo](https://github.com/Temurbek3912/AI-Comics) |
+| `Traffix-Vision-AI` | Computer Vision | Distributed smart traffic AI (YOLO, TensorRT, ONVIF, MQTT, FastAPI) | [View Repo](https://github.com/Temurbek3912/Traffix-Vision-AI) |
+| `TenderMind` | GovTech AI | Uzbekistan tender analysis, comparison & DOCX/PDF doc generator (Claude AI) | [View Repo](https://github.com/Temurbek3912/TenderMind) |
 | `AI-Cinema` | Video AI | Web interface for the AI Cinema video generation pipeline | [View Repo](https://github.com/Temurbek3912/AI-Cinema) |
 | `Uznat-Tovar` | Utility | Python product lookup & identification toolkit | [View Repo](https://github.com/Temurbek3912/Uznat-Tovar) |
 | `CRM-system` | Web App | Lightweight PHP CRM for client & workflow management | [View Repo](https://github.com/Temurbek3912/CRM-system) |
