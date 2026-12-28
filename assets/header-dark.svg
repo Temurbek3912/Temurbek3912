@@ -1,0 +1,27 @@
+<svg width="1000" height="200" viewBox="0 0 1000 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1000" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#161B22"/>
+    </linearGradient>
+    <linearGradient id="accent-dark" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="999" height="199" rx="16" fill="url(#bg-dark)" stroke="#30363D"/>
+  <g opacity="0.16" stroke="#8B949E" stroke-width="1">
+    <line x1="760" y1="0" x2="760" y2="200"/>
+    <line x1="820" y1="0" x2="820" y2="200"/>
+    <line x1="880" y1="0" x2="880" y2="200"/>
+    <line x1="940" y1="0" x2="940" y2="200"/>
+    <line x1="720" y1="50" x2="1000" y2="50"/>
+    <line x1="720" y1="100" x2="1000" y2="100"/>
+    <line x1="720" y1="150" x2="1000" y2="150"/>
+  </g>
+  <circle cx="880" cy="100" r="36" fill="#3B82F6" fill-opacity="0.12" stroke="#3B82F6" stroke-opacity="0.45"/>
+  <circle cx="880" cy="100" r="6" fill="#60A5FA"/>
+  <rect x="56" y="54" width="44" height="3" rx="1.5" fill="url(#accent-dark)"/>
+  <text x="56" y="106" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">Temurbek</text>
+  <text x="56" y="140" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">AI &amp; Python Developer  ·  Local-First Generative Studios &amp; Automation</text>
+</svg>
