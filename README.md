@@ -15,9 +15,13 @@
 
 ## About Me
 
+<img src="./assets/avatar.jpg" width="145" align="right" alt="Temurbek" />
+
 **EN** — I design and build local-first AI creative studios, multimodal pipelines, and practical web applications. My focus is combining local and cloud AI models (**Gemini**, **ComfyUI**, **Ollama**, **LM Studio**) with clean, fast, and reliable interfaces.
 
 **RU** — Проектирую и разрабатываю локально-облачные ИИ-студии, мультимодальные пайплайны и практичные веб-инструменты. Объединяю локальные и облачные модели (**Gemini**, **ComfyUI**, **Ollama**, **LM Studio**) с чистыми и быстрыми интерфейсами.
+
+<br clear="right"/>
 
 ---
 
