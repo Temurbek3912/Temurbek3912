@@ -1,66 +1,107 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-    <img alt="Temurbek — AI & Python Developer" src="./assets/header-light.svg" width="100%">
-  </picture>
-
-  <br/>
-  <br/>
-
-  <p>
-    <a href="https://temurbek3912.github.io">
-      <img src="https://img.shields.io/badge/Portfolio-temurbek3912.github.io-2563EB?style=flat-square" alt="Portfolio">
-    </a>
-    <a href="https://github.com/Temurbek3912?tab=repositories">
-      <img src="https://img.shields.io/badge/Repositories-GitHub-111827?style=flat-square&logo=github&logoColor=white" alt="Repositories">
-    </a>
-  </p>
-</div>
+<h1 align="center">
+  <a href="https://temurbek3912.github.io">
+    <picture>
+      <source height="200" media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+      <img height="200" alt="Temurbek" src="./assets/header-light.svg">
+    </picture>
+  </a>
+  <br>
+</h1>
+<p align="center">
+  AI &amp; Python Developer building local-first generative studios, multimodal pipelines &amp; web tools
+</p>
 
 ---
 
-### About / О себе
+## About Me
 
-**EN** — I build local-first AI creative studios, multimodal pipelines, and practical web tools. My focus is combining local & cloud models (Gemini, ComfyUI, Ollama, LM Studio) with clean, fast interfaces.
+**EN** — I design and build local-first AI creative studios, multimodal pipelines, and practical web applications. My focus is combining local and cloud AI models (**Gemini**, **ComfyUI**, **Ollama**, **LM Studio**) with clean, fast, and reliable interfaces.
 
-**RU** — Создаю локально-облачные ИИ-студии, мультимодальные пайплайны и практичные веб-инструменты. Объединяю локальные и облачные модели (Gemini, ComfyUI, Ollama, LM Studio) с чистыми и удобными интерфейсами.
+**RU** — Проектирую и разрабатываю локально-облачные ИИ-студии, мультимодальные пайплайны и практичные веб-инструменты. Объединяю локальные и облачные модели (**Gemini**, **ComfyUI**, **Ollama**, **LM Studio**) с чистыми и быстрыми интерфейсами.
 
 ---
 
-### Featured Projects / Избранные проекты
+## 👀 Featured Projects
 
-| Project | Stack | Description / Описание |
+Take a look at my core repositories:
+
+<p float="left" align="middle">
+  <a href="https://github.com/Temurbek3912/AI-Comics">
+    <img src="./assets/card-aicomics.svg" width="49%" alt="AI-Comics">
+  </a>
+  <a href="https://github.com/Temurbek3912/AI-Cinema">
+    <img src="./assets/card-aicinema.svg" width="49%" alt="AI-Cinema">
+  </a>
+</p>
+<p float="left" align="middle">
+  <a href="https://github.com/Temurbek3912/Uznat-Tovar">
+    <img src="./assets/card-uznattovar.svg" width="49%" alt="Uznat-Tovar">
+  </a>
+  <a href="https://github.com/Temurbek3912/CRM-system">
+    <img src="./assets/card-crm.svg" width="49%" alt="CRM-system">
+  </a>
+</p>
+
+---
+
+## ⚙️ Quick Start
+
+#### Explore Portfolio Website
+```text
+https://temurbek3912.github.io
+```
+
+#### Try My Flagship Studio (`AI-Comics`)
+```bash
+git clone https://github.com/Temurbek3912/AI-Comics.git
+cd AI-Comics
+pip install -e ".[pdf]"
+```
+
+---
+
+## 📖 Repository Cheatsheet
+
+| Project | Category | Description | Link |
+| :--- | :--- | :--- | :--- |
+| `AI-Comics` | Creative Studio | Manga, comics, webtoons, books & Gemini Vision translation | [View Repo](https://github.com/Temurbek3912/AI-Comics) |
+| `AI-Cinema` | Video AI | Web interface for the AI Cinema video generation pipeline | [View Repo](https://github.com/Temurbek3912/AI-Cinema) |
+| `Uznat-Tovar` | Utility | Python product lookup & identification toolkit | [View Repo](https://github.com/Temurbek3912/Uznat-Tovar) |
+| `CRM-system` | Web App | Lightweight PHP CRM for client & workflow management | [View Repo](https://github.com/Temurbek3912/CRM-system) |
+
+---
+
+### 📋 **Core Capabilities & Stack**
+
+| AI & Generative Pipelines | Backend & Architecture | Frontend & Tooling |
 | :--- | :--- | :--- |
-| **[AI-Comics](https://github.com/Temurbek3912/AI-Comics)** | `Python` `JS` `Gemini` `ComfyUI` | Local-first studio for creating & translating manga, comics, webtoons, and books.<br><sub>Локально-облачная студия создания и перевода манги, комиксов, вебтунов и книг.</sub> |
-| **[AI-Cinema](https://github.com/Temurbek3912/AI-Cinema)** | `Python` `Web UI` `GenAI` | Web interface for the AI Cinema video generation pipeline.<br><sub>Веб-интерфейс для пайплайна генерации видео AI Cinema.</sub> |
-| **[Uznat-Tovar](https://github.com/Temurbek3912/Uznat-Tovar)** | `Python` | Product lookup and identification tool.<br><sub>Инструмент для распознавания и поиска информации о товарах.</sub> |
-| **[CRM-system](https://github.com/Temurbek3912/CRM-system)** | `PHP` `Web` | Lightweight CRM web application for managing clients and workflows.<br><sub>Веб-приложение CRM для управления клиентами и рабочими процессами.</sub> |
+| 1. Google Gemini & Vision API | 1. Python 3.10+ | 1. Vanilla JavaScript (ES6+) |
+| 2. ComfyUI (SDXL / FLUX / Inpaint) | 2. Local HTTP API Servers | 2. HTML5 Canvas & Layered UI |
+| 3. Ollama & LM Studio Routing | 3. Atomic State & File Stores | 3. Modern CSS & Dark/Light Themes |
+| 4. Book & Novel Parsing (`EPUB/PDF`) | 4. Thread-safe Job Managers | 4. Pytest Automated Testing |
+| 5. Multi-Format Export (`PDF/CBZ/EPUB`) | 5. PHP Web Applications | 5. Git & GitHub Pages |
 
 ---
 
-### Tech Stack / Стек технологий
+## 🛠️ Tech Environment
 
-**AI & Generative Pipelines**  
-![Gemini](https://img.shields.io/badge/Google_Gemini-111827?style=flat-square&logo=googlegemini&logoColor=white)
-![ComfyUI](https://img.shields.io/badge/ComfyUI-111827?style=flat-square)
-![Ollama](https://img.shields.io/badge/Ollama-111827?style=flat-square&logo=ollama&logoColor=white)
-![LM Studio](https://img.shields.io/badge/LM_Studio-111827?style=flat-square)
+```bash
+export PRIMARY_STACK="Python, JavaScript, HTML/CSS, PHP"
+export AI_ENGINES="Google Gemini, ComfyUI, Ollama, LM Studio"
+export FOCUS="Local-First Creative Studios & Automation"
+```
 
-**Languages & Frameworks**  
-![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-111827?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-111827?style=flat-square&logo=css3&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-111827?style=flat-square&logo=php&logoColor=white)
-
-**Tools**  
-![Git](https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-111827?style=flat-square&logo=pytest&logoColor=white)
-![Pillow](https://img.shields.io/badge/Pillow-111827?style=flat-square)
+<p>
+  <img src="https://img.shields.io/badge/Python-3.10+-111827?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Google_Gemini-111827?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini">
+  <img src="https://img.shields.io/badge/ComfyUI-111827?style=flat-square" alt="ComfyUI">
+  <img src="https://img.shields.io/badge/Ollama-111827?style=flat-square&logo=ollama&logoColor=white" alt="Ollama">
+  <img src="https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+  <img src="https://img.shields.io/badge/PHP-111827?style=flat-square&logo=php&logoColor=white" alt="PHP">
+</p>
 
 ---
 
-<div align="center">
-  <sub>Open to interesting AI &amp; software projects · <a href="https://temurbek3912.github.io">temurbek3912.github.io</a></sub>
-</div>
+## ⭐️ Show Your Support
+
+If you find any of my projects useful, feel free to star the repositories or explore the live portfolio at **[temurbek3912.github.io](https://temurbek3912.github.io)**!
