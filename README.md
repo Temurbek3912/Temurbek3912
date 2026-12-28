@@ -80,6 +80,8 @@ pip install -e ".[pdf]"
 | `MadeInModa` | E-Commerce | Full-stack fashion marketplace with TOTP 2FA admin, OAuth & catalog (Python, React/TS) | [View Repo](https://github.com/Temurbek3912/MadeInModa) |
 | `Logist-Platform` | Logistics | Full-stack logistics & routing platform (FastAPI, OSRM, geocoding, weather, driver PWA) | [View Repo](https://github.com/Temurbek3912/Logist-Platform) |
 | `TenderMind` | GovTech AI | Uzbekistan tender analysis, comparison & DOCX/PDF doc generator (Claude AI) | [View Repo](https://github.com/Temurbek3912/TenderMind) |
+| `Anti-Scam-System` | Security AI | Real-time phone scam detection (Go WebRTC + Python FastAPI + Whisper + GPT-4o-mini) | [View Repo](https://github.com/Temurbek3912/Anti-Scam-System) |
+| `Telegram-Manager-Bot` | Automation | Enterprise Telegram bot with attendance, hashtag moderation & EXIF/dedup anti-fraud | [View Repo](https://github.com/Temurbek3912/Telegram-Manager-Bot) |
 | `AI-Cinema` | Video AI | Web interface for the AI Cinema video generation pipeline | [View Repo](https://github.com/Temurbek3912/AI-Cinema) |
 | `Uznat-Tovar` | Utility | Python product lookup & identification toolkit | [View Repo](https://github.com/Temurbek3912/Uznat-Tovar) |
 | `CRM-system` | Web App | Lightweight PHP CRM for client & workflow management | [View Repo](https://github.com/Temurbek3912/CRM-system) |
