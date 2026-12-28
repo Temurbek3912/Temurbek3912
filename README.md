@@ -74,6 +74,11 @@ pip install -e ".[pdf]"
 | :--- | :--- | :--- | :--- |
 | `AI-Comics` | Creative Studio | Manga, comics, webtoons, books & Gemini Vision translation | [View Repo](https://github.com/Temurbek3912/AI-Comics) |
 | `Traffix-Vision-AI` | Computer Vision | Distributed smart traffic AI (YOLO, TensorRT, ONVIF, MQTT, FastAPI) | [View Repo](https://github.com/Temurbek3912/Traffix-Vision-AI) |
+| `Autonomous-Media-Studio` | Media AI | Local-first autonomous video channel studio (FFmpeg, TTS, Telegram bot, 281 tests) | [View Repo](https://github.com/Temurbek3912/Autonomous-Media-Studio) |
+| `MeshForge` | 3D AI Studio | Local-first AI 3D mesh post-processing, UV unwrapping, normal baking & 3D print repair | [View Repo](https://github.com/Temurbek3912/MeshForge) |
+| `EduVerse` | EdTech Platform | Full-stack interactive learning platform (Next.js, TypeScript, Python, Docker) | [View Repo](https://github.com/Temurbek3912/EduVerse) |
+| `MadeInModa` | E-Commerce | Full-stack fashion marketplace with TOTP 2FA admin, OAuth & catalog (Python, React/TS) | [View Repo](https://github.com/Temurbek3912/MadeInModa) |
+| `Logist-Platform` | Logistics | Full-stack logistics & routing platform (FastAPI, OSRM, geocoding, weather, driver PWA) | [View Repo](https://github.com/Temurbek3912/Logist-Platform) |
 | `TenderMind` | GovTech AI | Uzbekistan tender analysis, comparison & DOCX/PDF doc generator (Claude AI) | [View Repo](https://github.com/Temurbek3912/TenderMind) |
 | `AI-Cinema` | Video AI | Web interface for the AI Cinema video generation pipeline | [View Repo](https://github.com/Temurbek3912/AI-Cinema) |
 | `Uznat-Tovar` | Utility | Python product lookup & identification toolkit | [View Repo](https://github.com/Temurbek3912/Uznat-Tovar) |
